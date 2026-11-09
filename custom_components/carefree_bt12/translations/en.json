@@ -1,0 +1,38 @@
+{
+  "config": {
+    "flow_title": "{name} ({address})",
+    "step": {
+      "bluetooth_confirm": {
+        "description": "Set up Carefree awning controller {name} ({address})?"
+      },
+      "user": {
+        "data": { "address": "Awning controller" }
+      }
+    },
+    "abort": {
+      "already_configured": "This awning is already set up.",
+      "no_devices_found": "No BT12 awning controller was found by any Bluetooth scanner.",
+      "not_supported": "This device is not a Carefree BT12."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "voltage": { "name": "Input voltage" },
+      "motor_current": { "name": "Motor current" },
+      "cycle_count": { "name": "Cycle count" },
+      "led_brightness": { "name": "LED brightness" }
+    },
+    "binary_sensor": {
+      "windy": { "name": "Windy" },
+      "motor_running": { "name": "Motor" },
+      "fully_extended": { "name": "Fully extended" },
+      "extend_obstructed": { "name": "Extend obstructed" },
+      "retract_obstructed": { "name": "Retract obstructed" },
+      "motor_fault": { "name": "Motor fault" },
+      "led_on": { "name": "LED" },
+      "ignition_lockout": { "name": "Ignition lockout" },
+      "pairing_window_open": { "name": "Pairing window" },
+      "motor_undervoltage": { "name": "Motor undervoltage" }
+    }
+  }
+}
